@@ -4,7 +4,7 @@ const HeroSection = () => {
   const handleDownloadCV = () => {
     // Create a blob with CV content or redirect to CV file
     const link = document.createElement('a');
-    link.href = '/cv.pdf'; // This would be served from public folder
+    link.href = '/My Resume (1).pdf'; // This would be served from public folder
     link.download = 'cv.pdf';
     document.body.appendChild(link);
     link.click();
@@ -25,7 +25,7 @@ const HeroSection = () => {
           variant="dark" 
           className="max-w-4xl mx-auto transform hover:scale-105 transition-all duration-500"
         >
-          <div className="animate-float mb-8">
+          {/* <div className="animate-float mb-8">
             <div className="w-40 h-40 mx-auto rounded-full glass p-4 mb-6 animate-glow">
               <div className="w-full h-full bg-gradient-to-br from-cyan to-teal rounded-full flex items-center justify-center">
                 <img
@@ -35,7 +35,7 @@ const HeroSection = () => {
                 />
               </div>
             </div>
-          </div>
+          </div> */}
           
           <h1 className="text-6xl font-bold mb-4 bg-gradient-to-r from-cyan to-teal bg-clip-text text-transparent">
             Ayushi Samaddar
@@ -46,7 +46,7 @@ const HeroSection = () => {
           </p>
           
           <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed">
-            Results-driven developer with 1+ years of experience at IIT BHILAI crafting responsive web applications 
+            Results-driven developer with 1+ years of experience crafting responsive web applications 
             and intelligent systems. Specialized in React.js, Node.js, and Machine Learning integration.
           </p>
           

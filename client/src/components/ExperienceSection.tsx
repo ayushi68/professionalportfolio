@@ -3,6 +3,18 @@ import { GlassCard } from '@/components/ui/glass-card';
 const ExperienceSection = () => {
   const experiences = [
     {
+      title: 'Full-Stack Developer',
+      company: 'OM Software',
+      location: 'Pune, Maharashtra',
+      period: 'Sep 2025 - Present',
+      status: 'Ongoing',
+      color: 'cyan',
+      achievements: [
+        'Built and maintained the official website for PuzzleBite, ensuring responsive design and smooth user experience.',
+        ' Created and implemented the iVantage web application, focusing on modern UI/UX principles and efficient front-end workflows.' 
+      ]
+    },
+    {
       title: 'Software Developer',
       company: 'IIT Bhilai',
       location: 'Bhilai, Chhattisgarh',

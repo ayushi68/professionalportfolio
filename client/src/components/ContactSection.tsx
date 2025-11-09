@@ -72,7 +72,7 @@ const ContactSection = () => {
     {
       icon: 'fas fa-map-marker-alt',
       label: 'Location',
-      value: 'Bhilai, Chhattisgarh, India',
+      value: 'Pune, Maharashtra, India',
       color: 'coral',
       href: null
     }

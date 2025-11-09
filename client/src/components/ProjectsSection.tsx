@@ -3,6 +3,19 @@ import { GlassCard } from '@/components/ui/glass-card';
 const ProjectsSection = () => {
   const projects = [
     {
+      title: 'Ivantage',
+      description: 'Created and implemented the iVantage web application, focusing on modern UI/UX principles and efficient front-end workflows.',
+      image: '/image.png',
+      technologies: ['React.js'],
+      stats: [
+        { label: 'RestFul APIs', value: '40%' }
+      ],
+      color: 'cyan',
+      category: 'MERN Stack',
+      demolink: 'https://ivantage.omsdev.in',
+      codelink: 'https://github.com/ayushi68'
+    },
+    {
       title: 'ISKCON Bhilai Management System',
       description: 'Comprehensive 110-page MERN stack application for event management, supporting 500+ users with optimized MongoDB APIs.',
       image: '/iskcon.png',
@@ -15,19 +28,19 @@ const ProjectsSection = () => {
       demolink: 'https://iskcon-bhilai-management-system.vercel.app/',
       codelink: 'https://github.com/ayushi68/IskconSeva'
     },
-    {
-      title: 'Evoting DApp',
-      description: 'Secure e-Voting decentralized application built with React.js and blockchain, achieving 100% uptime and enhanced security.',
-      image: '/vote.png',
-      technologies: ['React.js', 'Node.js', 'Blockchain'],
-      stats: [
-        { label: 'More Engagement', value: '25%' }
-      ],
-      color: 'teal',
-      category: 'React Dashboard',
-      // demolink: 'https://evoting-dapp.vercel.app/',
-      codelink: 'https://github.com/ayushi68/lottery-app-blockchain'
-    },
+    // {
+    //   title: 'Evoting DApp',
+    //   description: 'Secure e-Voting decentralized application built with React.js and blockchain, achieving 100% uptime and enhanced security.',
+    //   image: '/vote.png',
+    //   technologies: ['React.js', 'Node.js', 'Blockchain'],
+    //   stats: [
+    //     { label: 'More Engagement', value: '25%' }
+    //   ],
+    //   color: 'teal',
+    //   category: 'React Dashboard',
+    //   // demolink: 'https://evoting-dapp.vercel.app/',
+    //   codelink: 'https://github.com/ayushi68/lottery-app-blockchain'
+    // },
     {
       title: 'Speaker Verification System',
       description: 'Real-time speaker verification system using OpenCV and CNN, achieving 95% accuracy with real-time detection capabilities.',
